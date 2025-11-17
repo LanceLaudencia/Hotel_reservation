@@ -1,0 +1,51 @@
+/* Rooms.css - Animated Professional Theme */
+
+* { box-sizing: border-box; margin:0; padding:0; font-family:"Poppins", sans-serif; }
+
+.page-container {
+  padding: 26px;
+  min-height: 100vh;
+  background: #f6fbff;
+  animation: fadeIn .45s ease;
+}
+
+/* Header */
+.page-header { display:flex; justify-content:space-between; align-items:center; margin-bottom:18px; animation: slideDown .5s ease; }
+.page-header h1 { font-size:26px; font-weight:700; color:#0b1220; }
+
+/* Primary add button */
+.btn.primary { background:#2563eb; color:#fff; padding:10px 14px; border-radius:10px; border:none; transition: transform .12s ease; }
+.btn.primary:hover { transform: translateY(-4px); box-shadow: 0 12px 26px rgba(37,99,235,0.12); }
+
+/* Filters */
+.filters { display:flex; gap:12px; margin-bottom:18px; flex-wrap:wrap; }
+.filters input, .filters select {
+  padding:10px 12px; border-radius:10px; border:1px solid #e6edf3; background:#fff; min-width:150px;
+}
+
+/* Room grid */
+.room-grid {
+  display:grid; grid-template-columns: repeat(4,1fr); gap:18px; animation: fadeUp .55s ease;
+}
+.room-card {
+  background:#fff; padding:18px; border-radius:12px; box-shadow:0 12px 30px rgba(2,6,23,0.04);
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+.room-card:hover { transform: translateY(-6px); box-shadow:0 20px 40px rgba(2,6,23,0.08); }
+.room-card h3 { font-size:16px; margin-bottom:8px; color:#0f172a; }
+
+/* Status */
+.status.available { display:inline-block; padding:6px 12px; border-radius:999px; font-weight:700; background:#e0f2fe; color:#075985; }
+
+/* Responsive */
+@media (max-width: 1100px) {
+  .room-grid { grid-template-columns: repeat(2,1fr); }
+}
+@media (max-width: 640px) {
+  .room-grid { grid-template-columns: 1fr; }
+}
+
+/* Animations */
+@keyframes fadeUp { from{ opacity:0; transform:translateY(10px);} to{ opacity:1; transform:translateY(0);} }
+@keyframes fadeIn { from{ opacity:0 } to{ opacity:1 } }
+@keyframes slideDown { from{ opacity:0; transform:translateY(-10px);} to{ opacity:1; transform:translateY(0);} }

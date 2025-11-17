@@ -1,0 +1,19 @@
+{
+    "name": "admin/backend",
+    "autoload": {
+        "psr-4": {
+            "Admin\\Backend\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "LanceLaudencia",
+            "email": "lancelaudencia0@gmail.com"
+        }
+    ],
+    "require": {
+        "twilio/sdk": "^8.8",
+        "firebase/php-jwt": "^6.11",
+        "phpmailer/phpmailer": "^7.0"
+    }
+}

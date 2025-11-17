@@ -1,0 +1,71 @@
+/* Guests.css - Animated Professional Theme */
+
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: "Poppins", sans-serif; }
+
+.guests-page {
+  padding: 28px;
+  background: #f6f9fc;
+  min-height: 100vh;
+  animation: pageReveal 0.45s ease;
+}
+
+/* Header + Add button */
+.guests-header { display:flex; justify-content:space-between; align-items:center; margin-bottom:20px; animation: slideDown .5s ease; }
+.guests-header h1 { font-size:26px; font-weight:700; color:#0b1220; }
+.add-btn {
+  display:inline-flex; gap:8px; align-items:center;
+  background:#16a34a; color:#fff; padding:10px 14px; border-radius:10px; border:none;
+  transition: transform .14s ease, box-shadow .14s ease;
+}
+.add-btn:hover { transform: translateY(-4px); box-shadow: 0 12px 26px rgba(16,185,129,0.12); }
+
+/* Toolbar */
+.guests-toolbar { display:flex; gap:12px; margin-bottom:18px; flex-wrap:wrap; align-items:center; }
+.search-box { flex:1; min-width:200px; padding:10px 12px; border-radius:10px; border:1px solid #e6edf3; background:#fff; }
+.sort-box { padding:10px 12px; border-radius:10px; border:1px solid #e6edf3; background:#fff; }
+
+/* Table container */
+.table-container {
+  background:#fff; padding:18px; border-radius:12px; box-shadow: 0 8px 28px rgba(2,6,23,0.04);
+  animation: fadeIn .55s ease;
+}
+.guests-table { width:100%; border-collapse:collapse; }
+.guests-table th { padding:12px; background:#f8fafc; font-size:13px; text-align:left; color:#374151; font-weight:700; }
+.guests-table td { padding:12px; border-bottom:1px solid #f1f5f9; font-size:14px; color:#374151; }
+.guests-table tbody tr:hover { background:#fbfdff; transition: background .14s ease; }
+
+/* Action buttons */
+.table-btn { display:inline-flex; align-items:center; justify-content:center; padding:8px; border-radius:8px; border:none; cursor:pointer; transition: transform .12s ease; }
+.table-btn.edit { background:#2563eb; color:#fff; margin-right:6px; }
+.table-btn.delete { background:#ef4444; color:#fff; }
+
+.table-btn:hover { transform: translateY(-3px); }
+
+/* Pagination */
+.pagination { display:flex; justify-content:center; gap:12px; margin-top:14px; align-items:center; }
+.pagination button { padding:8px 12px; border-radius:8px; border:none; background:#eef2ff; cursor:pointer; transition: transform .12s ease; }
+.pagination button:disabled { opacity:.5; cursor:not-allowed; transform:none; }
+
+/* Modals */
+.modal-wrapper {
+  position:fixed; inset:0; display:flex; justify-content:center; align-items:center;
+  background: rgba(2,6,23,0.48); z-index:999; animation: fadeIn .18s ease;
+}
+.modal-box {
+  width:420px; background:#fff; padding:20px; border-radius:12px; box-shadow: 0 12px 36px rgba(2,6,23,0.16);
+  transform: translateY(8px); animation: modalPop .22s cubic-bezier(.2,.9,.28,1);
+}
+.modal-box.small { width:320px; }
+.modal-box h2 { margin-bottom:12px; font-size:18px; }
+.modal-box input { width:100%; padding:10px 12px; margin-bottom:12px; border-radius:10px; border:1px solid #e6edf3; }
+
+.modal-actions { display:flex; justify-content:flex-end; gap:10px; margin-top:8px; }
+.modal-actions .save { background:#2563eb; color:#fff; padding:10px 14px; border-radius:8px; border:none; }
+.modal-actions .cancel { background:#f3f4f6; padding:10px 14px; border-radius:8px; border:none; }
+.modal-actions .delete { background:#ef4444; color:#fff; padding:10px 14px; border-radius:8px; border:none; }
+
+/* Animations */
+@keyframes pageReveal { from { opacity: 0; transform: translateY(6px); } to { opacity:1; transform: translateY(0);} }
+@keyframes fadeIn { from { opacity: 0 } to { opacity: 1 } }
+@keyframes modalPop { from { opacity:0; transform: scale(.98) translateY(8px); } to { opacity:1; transform: scale(1) translateY(0); } }
+@keyframes slideDown { from { opacity:0; transform: translateY(-10px);} to { opacity:1; transform:translateY(0);} }

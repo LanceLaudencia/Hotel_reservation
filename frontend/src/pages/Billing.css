@@ -1,0 +1,95 @@
+/* Billing.css - Animated Professional Theme */
+
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: "Poppins", sans-serif; }
+
+.page-container {
+  padding: 28px;
+  background: #f5f7fa;
+  min-height: 100vh;
+  animation: pageFade 0.45s ease;
+}
+
+/* Header */
+.page-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 22px; animation: slideDown 0.55s ease; }
+.page-header h1 { font-size: 26px; font-weight: 600; color: #111827; }
+
+/* Filters */
+.filters { display: flex; gap: 12px; margin-bottom: 18px; align-items: center; flex-wrap: wrap; }
+.filters input, .filters select {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #e6edf3;
+  background: #fff;
+  min-width: 200px;
+  transition: box-shadow .18s ease, transform .12s ease;
+}
+.filters input:focus, .filters select:focus { outline: none; box-shadow: 0 6px 18px rgba(37,99,235,0.08); transform: translateY(-1px); }
+
+/* Buttons */
+.btn {
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  background: #eef2ff;
+  transition: transform .12s ease, box-shadow .12s ease;
+}
+.btn:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(2,6,23,0.08); }
+.btn.primary { background: #2563eb; color: #fff; }
+
+/* Table */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 6px 20px rgba(2,6,23,0.06);
+  animation: fadeUp 0.55s ease;
+}
+.table thead th {
+  padding: 14px 16px;
+  background: #f8fafc;
+  font-weight: 700;
+  font-size: 13px;
+  color: #374151;
+  text-align: left;
+}
+.table tbody td {
+  padding: 14px 16px;
+  border-bottom: 1px solid #f1f5f9;
+  color: #374151;
+  font-size: 14px;
+}
+.table tbody tr:hover { background: #fbfdff; transform: translateZ(0); transition: background .16s ease; }
+
+/* Status badges */
+.status {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 12px;
+}
+.status.paid { background: #ecfdf5; color: #065f46; }
+.status.unpaid { background: #fff1f2; color: #991b1b; }
+
+/* Small action button */
+.btn.small { padding: 6px 10px; font-size: 13px; }
+
+/* Empty state */
+.empty {
+  background: #fff;
+  padding: 28px;
+  border-radius: 12px;
+  text-align: center;
+  color: #6b7280;
+  box-shadow: 0 6px 20px rgba(2,6,23,0.04);
+  animation: fadeIn 0.5s ease;
+}
+
+/* Animations */
+@keyframes fadeUp { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes pageFade { from { opacity: 0 } to { opacity: 1 } }
+@keyframes slideDown { from { opacity: 0; transform: translateY(-10px) } to { opacity: 1; transform: translateY(0) } }
+@keyframes fadeIn { from { opacity: 0 } to { opacity: 1 } }
